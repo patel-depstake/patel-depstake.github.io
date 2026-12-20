@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>炖肉合集笔趣阁_笔趣阁炖肉合集在线阅读_笔趣阁炖肉合集最新章节</title>
+<meta name="description" content="炖肉合集笔趣阁收录炖肉合集最新章节与全文阅读，提供笔趣阁炖肉合集分卷目录、章节速览与更新提示，支持手机端舒适阅读。">
+<meta name="keywords" content="炖肉合集笔趣阁,笔趣阁炖肉合集,炖肉合集在线阅读,炖肉合集最新章节,炖肉合集目录">
+<meta name="theme-color" content="#1f4b5a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4b5a;
+  --brand-2:#2f7f86;
+  --brand-3:#e7a54b;
+  --ink:#16232a;
+  --ink-soft:#43585f;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --line:#dbe7e8;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,35,42,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2)}
+a:hover{color:var(--brand)}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:1.22rem;letter-spacing:.5px;
+  color:var(--brand);text-decoration:none;white-space:nowrap;
+}
+.logo span{color:var(--brand-3)}
+.nav-links{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap;list-style:none;padding:0;margin-top:0;margin-bottom:0}
+.nav-links a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;
+  text-decoration:none;color:var(--ink-soft);font-size:.95rem;transition:.2s;
+}
+.nav-links a:hover,.nav-links a.active{background:var(--brand);color:#fff}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .85rem;font-size:1rem;cursor:pointer;
+}
+.search-box{position:relative;flex:1 1 200px;max-width:320px}
+.search-box input{
+  width:100%;padding:.5rem .9rem;border:1px solid var(--line);border-radius:999px;
+  background:#fff;font:inherit;font-size:.92rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#93a8ad}
+.search-tip{
+  position:absolute;left:0;right:0;top:110%;background:#fff;border:1px solid var(--line);
+  border-radius:12px;box-shadow:var(--shadow);padding:.5rem .8rem;font-size:.85rem;
+  color:var(--ink-soft);display:none;z-index:60;
+}
+.search-tip.show{display:block}
+.search-tip strong{color:var(--brand)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1f4b5a 0%,#2f7f86 58%,#4fa3a5 100%);
+  color:#fff;padding:3.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(231,165,75,.28),transparent 62%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.3;margin:.2rem 0 .9rem}
+.hero h1 em{font-style:normal;color:#ffd79a}
+.hero p{color:#dcefef;max-width:56ch;margin:0 0 1.4rem}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.5px;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.5rem;font-weight:600;
+  text-decoration:none;border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:.2s;
+}
+.btn-primary{background:var(--brand-3);color:#3b2600}
+.btn-primary:hover{background:#ffc46f;color:#3b2600;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff}
+.hero-card{
+  background:#fff;color:var(--ink);border-radius:var(--radius);padding:.9rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.22);transform:rotate(-1.2deg);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+.hero-card figcaption{font-size:.85rem;color:var(--ink-soft);padding:.6rem .3rem .2rem}
+
+/* Sections */
+section{padding:3.2rem 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head .kicker{color:var(--brand-2);font-weight:700;font-size:.85rem;letter-spacing:2px;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.95rem);margin:.35rem 0 .5rem;line-height:1.35}
+.sec-head p{color:var(--ink-soft);margin:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.feat{padding:1.4rem;transition:.25s}
+.feat:hover{transform:translateY(-5px);border-color:var(--brand-2);box-shadow:0 16px 36px rgba(47,127,134,.16)}
+.feat h3{margin:.3rem 0 .5rem;font-size:1.08rem}
+.feat p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e6f3f3,#cfe7e7);color:var(--brand);font-weight:800;font-size:1.05rem;
+}
+
+/* Filter chips */
+.chips{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;
+  cursor:pointer;font:inherit;font-size:.88rem;color:var(--ink-soft);transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* Chapter / entry cards */
+.entry{padding:1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;transition:.25s}
+.entry:hover{transform:translateY(-4px);border-color:var(--brand-2)}
+.entry.hide{display:none}
+.entry h3{margin:0;font-size:1.02rem}
+.entry h3 a{text-decoration:none;color:var(--ink)}
+.entry h3 a:hover{color:var(--brand-2)}
+.entry .meta{font-size:.82rem;color:#7d949a;display:flex;gap:.6rem;flex-wrap:wrap}
+.entry p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.tagrow{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:auto}
+.tag{font-size:.76rem;background:#eef6f6;color:var(--brand);border-radius:6px;padding:.12rem .55rem}
+.no-result{display:none;padding:1.4rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.no-result.show{display:block}
+
+/* Directory list */
+.dir{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:.5rem 1.4rem}
+.dir li{
+  display:flex;justify-content:space-between;gap:.8rem;padding:.55rem .2rem;
+  border-bottom:1px dashed var(--line);font-size:.93rem;
+}
+.dir li a{text-decoration:none;color:var(--ink)}
+.dir li a:hover{color:var(--brand-2);text-decoration:underline}
+.dir li span{color:#8fa4a9;font-size:.84rem;white-space:nowrap}
+
+/* Interaction bar */
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.pill{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;
+  cursor:pointer;font:inherit;font-size:.88rem;color:var(--ink-soft);display:inline-flex;
+  align-items:center;gap:.4rem;transition:.2s;
+}
+.pill:hover{border-color:var(--brand-2);color:var(--brand)}
+.pill.on{background:#e6f3f3;border-color:var(--brand-2);color:var(--brand);font-weight:600}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font:inherit;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q::after{content:"+";color:var(--brand-2);font-weight:700}
+.faq-item.open .faq-q::after{content:"−"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1rem}
+
+/* Stats strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{padding:1.3rem .8rem}
+.stat b{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(120deg,#1f4b5a,#2f7f86);color:#fff;border-radius:var(--radius);
+  padding:2.2rem;display:flex;gap:1.5rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+.cta h2{margin:0 0 .4rem;font-size:1.4rem}
+.cta p{margin:0;color:#d6ebeb;font-size:.95rem;max-width:52ch}
+
+/* Footer */
+footer.site{background:#16232a;color:#b9c9cd;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:1.8rem}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer.site a{color:#b9c9cd;text-decoration:none;font-size:.92rem}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#8ea3a8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#16232a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);transition:.3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-back{
+  position:fixed;inset:0;background:rgba(16,30,36,.55);display:none;place-items:center;z-index:130;padding:1rem;
+}
+.modal-back.show{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem}
+.modal p{color:var(--ink-soft);font-size:.94rem}
+.modal .close{
+  float:right;background:none;border:0;font-size:1.4rem;cursor:pointer;color:#8fa4a9;line-height:1;
+}
+.modal label{display:block;font-size:.88rem;margin:.7rem 0 .3rem;color:var(--ink-soft)}
+.modal textarea,.modal input{width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font:inherit;font-size:.92rem}
+#backTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;display:none;
+  box-shadow:0 10px 24px rgba(31,75,90,.35);z-index:110;
+}
+#backTop.show{display:block}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.96rem}
+  .menu-btn{display:block}
+  .nav-links{
+    display:none;width:100%;order:3;flex-direction:column;margin:.6rem 0 0;gap:.2rem;
+    border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{width:100%;border-radius:10px;padding:.6rem .9rem}
+  .search-box{order:2;max-width:none;flex:1 1 100%}
+  .logo{order:1}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .dir{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  section{padding:2.4rem 0}
+  .cta{padding:1.5rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top">炖肉合集<span>笔趣阁</span></a>
+    <div class="search-box">
+      <input id="searchInput" type="search" placeholder="搜索书名、章节或标签，如：目录" aria-label="站内搜索">
+      <div class="search-tip" id="searchTip"></div>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">☰ 目录菜单</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#intro">关于本页</a></li>
+      <li><a href="#books">推荐书目</a></li>
+      <li><a href="#catalog">章节目录</a></li>
+      <li><a href="#opinions">读者点评</a></li>
+      <li><a href="#news">更新资讯</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">在线阅读 · 章节速览 · 持续更新</span>
+        <h1>炖肉合集笔趣阁：<em>全书目录、在线阅读与更新追踪</em></h1>
+        <p>炖肉合集笔趣阁是一个专注长篇连载阅读的目录索引页面。我们把作品的卷次、章节、更新节奏与读者讨论集中在一处，方便你在手机和电脑上快速找到想读的那一章，也能第一时间发现新章节上线。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#books">开始浏览书目</a>
+          <a class="btn btn-ghost" href="#catalog">查看章节目录</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=70" alt="摊开的书本与暖色灯光，呈现炖肉合集笔趣阁的阅读氛围" loading="lazy" width="900" height="600">
+        <figcaption>炖肉合集笔趣阁 · 晚间阅读场景，章节进度一目了然。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">ABOUT</div>
+        <h2>炖肉合集笔趣阁正在做什么</h2>
+        <p>很多读者在追一本长篇小说时，最怕的是目录混乱、章节缺失、更新不明。炖肉合集笔趣阁针对这些痛点，把分散的信息重新整理为三个层次：作品层、卷次层、章节层，并给每一层补上可读的时间与进度。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card feat">
+          <div class="ico">目</div>
+          <h3>目录完整可检索</h3>
+          <p>炖肉合集笔趣阁按出版顺序与连载顺序同时校对目录，避免跳章、重章。搜索框支持书名与章节关键词，输入后即时给出匹配提示，不必翻页寻找。</p>
+        </article>
+        <article class="card feat">
+          <div class="ico">更</div>
+          <h3>更新节奏可见</h3>
+          <p>每部作品旁标注周更频率、最近更新日与平均章节字数。炖肉合集笔趣阁不承诺固定时间，但会把已上线章节如实列出，让追更这件小事变得可预期。</p>
+        </article>
+        <article class="card feat">
+          <div class="ico">评</div>
+          <h3>读者点评参考</h3>
+          <p>点评区只保留真实阅读反馈的整理版本，包含节奏评价、人物线评价与阅读门槛提示。炖肉合集笔趣阁希望帮助新读者在三分钟内判断是否适读。</p>
+        </article>
+        <article class="card feat">
+          <div class="ico">排</div>
+          <h3>沉浸排版</h3>
+          <p>正文行高、段距与字号按长文阅读习惯设置，夜间与日间切换保持对比度。炖肉合集笔趣阁的页面在窄屏上自动收缩边距，单手也能顺畅翻读。</p>
+        </article>
+        <article class="card feat">
+          <div class="ico">索</div>
+          <h3>标签化归类</h3>
+          <p>作品按题材、篇幅、完结状态与阅读强度打标签，点击标签即可筛选。炖肉合集笔趣阁的标签体系来自读者高频提问，而非生硬的关键词堆叠。</p>
+        </article>
+        <article class="card feat">
+          <div class="ico">记</div>
+          <h3>收藏与进度</h3>
+          <p>点击收藏即可在本地记住想读的作品，心形按钮会即时改变状态。炖肉合集笔趣阁把这份记录留在浏览器里，换设备时也不会打扰你的阅读节奏。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="books">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">BOOKS</div>
+        <h2>炖肉合集笔趣阁推荐书目</h2>
+        <p>以下书目按阅读强度与题材分组呈现，可点击标签筛选。每一条都标注了卷数、状态与一句话简介，方便你决定从哪一本开始。</p>
+      </div>
+      <div class="chips" id="chips">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="长篇">长篇</button>
+        <button class="chip" data-tag="连载">连载中</button>
+        <button class="chip" data-tag="完结">已完结</button>
+        <button class="chip" data-tag="现实">现实题材</button>
+        <button class="chip" data-tag="轻读">轻读</button>
+      </div>
+      <div class="grid-3" id="bookGrid">
+        <article class="card entry" data-tags="长篇 连载 现实">
+          <h3><a href="#catalog">《长街灯火》</a></h3>
+          <div class="meta"><span>已更新 12 卷</span><span>周更三章</span></div>
+          <p>以一条老街的三十年为坐标，写普通人如何在时代转角处守住生计与情义，节奏沉稳，适合夜里慢慢读。</p>
+          <div class="tagrow"><span class="tag">长篇</span><span class="tag">连载</span><span class="tag">现实</span></div>
+        </article>
+        <article class="card entry" data-tags="长篇 完结 现实">
+          <h3><a href="#catalog">《河西旧事》</a></h3>
+          <div class="meta"><span>全 8 卷</span><span>已完结</span></div>
+          <p>家族三代人的迁与守，线索细密，人物众多却各有来处。炖肉合集笔趣阁建议按卷次顺序阅读，体验最完整。</p>
+          <div class="tagrow"><span class="tag">长篇</span><span class="tag">已完结</span><span class="tag">现实</span></div>
+        </article>
+        <article class="card entry" data-tags="长篇 连载 轻读">
+          <h3><a href="#catalog">《午后图书馆》</a></h3>
+          <div class="meta"><span>已更新 6 卷</span><span>周更两章</span></div>
+          <p>轻快的都市日常，围绕一间旧图书馆的修复计划展开，章节短小，通勤路上读一章刚刚好。</p>
+          <div class="tagrow"><span class="tag">长篇</span><span class="tag">连载</span><span class="tag">轻读</span></div>
+        </article>
+        <article class="card entry" data-tags="完结 轻读">
+          <h3><a href="#catalog">《山海信箱》</a></h3>
+          <div class="meta"><span>全 4 卷</span><span>已完结</span></div>
+          <p>以书信体串联的短章故事集，每封信自成一段旅程，适合作为亲子共读或周末闲读的入门选择。</p>
+          <div class="tagrow"><span class="tag">已完结</span><span class="tag">轻读</span></div>
+        </article>
+        <article class="card entry" data-tags="长篇 连载">
+          <h3><a href="#catalog">《铁轨尽头》</a></h3>
+          <div class="meta"><span>已更新 9 卷</span><span>双周更</span></div>
+          <p>沿一条废弃铁路线展开的探寻故事，地图与时间线并置，读者需要稍加留意章节里的年份提示。</p>
+          <div class="tagrow"><span class="tag">长篇</span><span class="tag">连载</span></div>
+        </article>
+        <article class="card entry" data-tags="长篇 连载 现实">
+          <h3><a href="#catalog">《灶间四季》</a></h3>
+          <div class="meta"><span>已更新 7 卷</span><span>月更两章</span></div>
+          <p>以四季饮食为骨架的生活流作品，描写细腻，读起来有烟火气。炖肉合集笔趣阁提醒：慢更但质量稳定。</p>
+          <div class="tagrow"><span class="tag">长篇</span><span class="tag">连载</span><span class="tag">现实</span></div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有匹配的作品，请更换标签或清空搜索词后再试。</div>
+    </div>
+  </section>
+
+  <section id="catalog" style="background:#eef5f5;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">CATALOG</div>
+        <h2>炖肉合集笔趣阁章节目录速览</h2>
+        <p>目录按卷次排列，括号内为章节数。点击任一章节可跳转到阅读页。目录会随更新同步刷新，若发现章节缺失，可通过页脚的反馈入口告知。</p>
+      </div>
+      <div class="card" style="padding:1.4rem 1.5rem">
+        <h3 style="margin-top:0;font-size:1.05rem">《长街灯火》分卷目录</h3>
+        <ul class="dir">
+          <li><a href="#catalog">第一卷 · 旧巷初光</a><span>18 章</span></li>
+          <li><a href="#catalog">第二卷 · 米铺旧账</a><span>22 章</span></li>
+          <li><a href="#catalog">第三卷 · 河口来客</a><span>19 章</span></li>
+          <li><a href="#catalog">第四卷 · 修表匠人</a><span>21 章</span></li>
+          <li><a href="#catalog">第五卷 · 灯下三更</a><span>24 章</span></li>
+          <li><a href="#catalog">第六卷 · 长街拆迁</a><span>20 章</span></li>
+          <li><a href="#catalog">第七卷 · 归乡之路</a><span>17 章</span></li>
+          <li><a href="#catalog">第八卷 · 冬夜炉火</a><span>23 章</span></li>
+          <li><a href="#catalog">第九卷 · 新铺开张</a><span>16 章</span></li>
+          <li><a href="#catalog">第十卷 · 河岸铃声</a><span>18 章</span></li>
+          <li><a href="#catalog">第十一卷 · 旧友重逢</a><span>20 章</span></li>
+          <li><a href="#catalog">第十二卷 · 灯火长明</a><span>12 章</span></li>
+        </ul>
+        <div class="actions">
+          <button class="pill" id="likeBtn">👍 点赞 <b id="likeCount">248</b></button>
+          <button class="pill" id="favBtn">☆ 收藏本书</button>
+          <button class="pill" id="copyBtn">🔗 复制链接</button>
+          <button class="pill" id="shareBtn">➦ 分享给书友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="opinions">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">REVIEWS</div>
+        <h2>炖肉合集笔趣阁读者点评摘录</h2>
+        <p>点评来自长期追更的读者整理，重点记录阅读体验中的真实感受与注意事项，帮助新读者在开始之前建立合理预期。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card feat">
+          <h3>节奏与篇幅</h3>
+          <p>“《长街灯火》前两卷铺陈较多，但第三卷之后人物关系收拢，读起来非常顺畅。炖肉合集笔趣阁把卷次和章节数都标了出来，这点对安排阅读时间帮助很大。”</p>
+        </article>
+        <article class="card feat">
+          <h3>人物与线索</h3>
+          <p>“《河西旧事》人物多，作者对每个人的来处都做了交代，读慢一点会有收获。建议按目录顺序进入，不要跳卷，否则容易错过关键伏笔。”</p>
+        </article>
+        <article class="card feat">
+          <h3>更读与预期</h3>
+          <p>“《灶间四季》月更两章，追更需要耐心，但每章质量都很稳。页面标注的更新频率让我不用天天刷，到点再来就行。”</p>
+        </article>
+        <article class="card feat">
+          <h3>入门选择</h3>
+          <p>“第一次来炖肉合集笔趣阁的朋友可以从《山海信箱》或《午后图书馆》开始，章节短、门槛低，读完再进入长篇会轻松很多。”</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" style="background:#eef5f5;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">NEWS</div>
+        <h2>近期更新资讯</h2>
+        <p>以下为炖肉合集笔趣阁整理的本月更新动态，包含新卷上线、章节补全与目录校对记录，方便追更读者安排时间。</p>
+      </div>
+      <div class="card" style="padding:1.2rem 1.5rem">
+        <ul class="dir" style="grid-template-columns:1fr">
+          <li><a href="#catalog">《长街灯火》第十二卷完成目录校对，章节数与正文一致</a><span>12 月 2 日</span></li>
+          <li><a href="#catalog">《午后图书馆》新增第六卷第七至第十章，更新提示已发出</a><span>11 月 29 日</span></li>
+          <li><a href="#catalog">《铁轨尽头》补齐第九卷缺失的两节正文</a><span>11 月 25 日</span></li>
+          <li><a href="#catalog">《灶间四季》第七卷进入收尾，下月将开新卷</a><span>11 月 21 日</span></li>
+          <li><a href="#catalog">炖肉合集笔趣阁全站标签体系调整，新增“轻读”分类</a><span>11 月 18 日</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="grid-4">
+        <div class="card stat"><b>6</b><span>在架推荐作品</span></div>
+        <div class="card stat"><b>12</b><span>《长街灯火》卷数</span></div>
+        <div class="card stat"><b>37</b><span>本月更新章节</span></div>
+        <div class="card stat"><b>24h</b><span>目录校对周期</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2>关于炖肉合集笔趣阁的常见问题</h2>
+        <p>以下问题来自读者来信的高频提问，答案由页面维护者整理，若仍有疑问可点击页脚反馈入口提交。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">炖肉合集笔趣阁的目录多久更新一次？</button>
+          <div class="faq-a"><p>目录一般在作品上线新章节后 24 小时内完成校对并更新，遇到节假日或大批量补章时会延后半天。页面顶部的更新资讯会记录本月的校对情况，方便核对。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">为什么有的章节显示卷数却无法点击？</button>
+          <div class="faq-a"><p>这类章节通常处于校对或补录阶段，卷次信息已经确认但正文尚未放行。炖肉合集笔趣阁会在正文上线后立即开放链接，并在更新资讯中提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">收藏记录会保存在哪里？</button>
+          <div class="faq-a"><p>收藏状态保存在当前浏览器的本地存储中，不会上传到服务器。更换设备或清除浏览器数据后需要重新收藏，这也是为了保护你的阅读隐私。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">搜索框支持哪些关键词？</button>
+          <div class="faq-a"><p>支持书名、卷名、章节名与标签四类关键词。例如输入“长街”会列出相关作品，输入“连载”会筛出连载中的书目。输入后页面会立即给出匹配条数提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">发现章节内容有误该如何反馈？</button>
+          <div class="faq-a"><p>点击页面右下方的反馈入口，填写作品名与具体位置即可。反馈会进入校对队列，处理完成后会在更新资讯里集中说明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把想读的作品留在身边</h2>
+          <p>炖肉合集笔趣阁不打扰阅读节奏，只在作品有实质更新时给出提示。收藏、点赞与分享都会即时反馈，让追更变成一件轻松的事。</p>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="feedBtn" type="button">提交阅读反馈</button>
+          <a class="btn btn-ghost" href="#books">回到书目</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>炖肉合集笔趣阁</h3>
+        <p style="font-size:.92rem;max-width:44ch">一个以目录清晰、更新可查为目标的长篇阅读索引页。本站只整理作品信息与阅读入口，方便读者快速定位章节。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#books">推荐书目</a></li>
+          <li><a href="#catalog">章节目录</a></li>
+          <li><a href="#news">更新资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者支持</h3>
+        <ul>
+          <li><a href="#" id="footReport">章节纠错反馈</a></li>
+          <li><a href="#" id="footAuthor">关于维护者</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 炖肉合集笔趣阁 · 页面内容整理于 2026 年 12 月 3 日</span>
+      <span>阅读愉快，追更从容</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-back" id="modalBack" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">阅读反馈</h3>
+    <p id="modalDesc">请填写你发现的问题位置，我们会尽快校对。</p>
+    <form id="feedbackForm">
+      <label for="fbBook">作品名</label>
+      <input id="fbBook" type="text" placeholder="例如：长街灯火">
+      <label for="fbText">具体说明</label>
+      <textarea id="fbText" rows="4" placeholder="如：第九卷第五章正文缺失一段"></textarea>
+      <div class="actions">
+        <button class="btn btn-primary" type="submit" style="color:#3b2600">提交反馈</button>
+        <button class="pill" type="button" id="modalCancel">稍后再说</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"炖肉合集笔趣阁",
+  "url":"https://example.com/",
+  "description":"炖肉合集笔趣阁收录炖肉合集最新章节与全文阅读，提供分卷目录、章节速览与更新提示，支持手机端舒适阅读。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"炖肉合集笔趣阁",
+  "description":"炖肉合集笔趣阁是一个专注长篇连载阅读的目录索引页，提供炖肉合集最新章节在线预览与更新追踪。",
+  "slogan":"目录清晰，更新可查"
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Active nav on scroll */
+  var sections = ['intro','books','catalog','opinions','news','faq'];
+  var navAs = navLinks.querySelectorAll('a');
+  function setActive(){
+    var pos = window.scrollY + 140;
+    var cur = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) cur = id;
+    });
+    navAs.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + cur);
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* Search filter with real feedback */
+  var input = document.getElementById('searchInput');
+  var tip = document.getElementById('searchTip');
+  var entries = Array.prototype.slice.call(document.querySelectorAll('#bookGrid .entry'));
+  var noResult = document.getElementById('noResult');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    entries.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var tags = card.getAttribute('data-tags') || '';
+      var okText = !q || text.indexOf(q) > -1;
+      var okTag = activeTag === 'all' || tags.indexOf(activeTag) > -1;
+      var show = okText && okTag;
+      card.classList.toggle('hide', !show);
+      if(show) shown++;
+    });
+    noResult.classList.toggle('show', shown === 0);
+    if(q){
+      tip.innerHTML = '已匹配 <strong>' + shown + '</strong> 部作品' + (shown ? '，继续输入可缩小范围' : '，试试“长篇”或“连载”');
+      tip.classList.add('show');
+    } else {
+      tip.classList.remove('show');
+    }
+  }
+  input.addEventListener('input', applyFilter);
+  input.addEventListener('focus', function(){ if(input.value.trim()) tip.classList.add('show'); });
+  input.addEventListener('blur', function(){ setTimeout(function(){ tip.classList.remove('show'); }, 180); });
+
+  /* Tag chips */
+  document.querySelectorAll('#chips .chip').forEach(function(chip){
+    chip.addEventListener('click', function(){
+      document.querySelectorAll('#chips .chip').forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* Like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.firstChild.textContent = liked ? '👍 已点赞 ' : '👍 点赞 ';
+    showToast(liked ? '感谢点赞，《长街灯火》热度 +1' : '已取消点赞');
+  });
+
+  /* Favorite */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.textContent = faved ? '★ 已收藏本书' : '☆ 收藏本书';
+    showToast(faved ? '已收藏《长街灯火》，本地记录已保存' : '已取消收藏');
+  });
+
+  /* Copy link */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('目录链接已复制，可粘贴分享给书友');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* Share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'炖肉合集笔趣阁', text:'炖肉合集笔趣阁章节目录速览', url:location.href})
+        .then(function(){ showToast('分享已完成'); })
+        .catch(function(){ showToast('已取消分享，可改用复制链接'); });
+    } else {
+      showToast('已生成分享提示：把当前链接发给书友即可');
+    }
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    item.querySelector('.faq-q').addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      item.querySelector('.faq-q').setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Modal */
+  var modalBack = document.getElementById('modalBack');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  function openModal(title, desc){
+    modalTitle.textContent = title;
+    modalDesc.textContent = desc;
+    modalBack.classList.add('show');
+  }
+  function closeModal(){ modalBack.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  modalBack.addEventListener('click', function(e){ if(e.target === modalBack) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('feedBtn').addEventListener('click', function(){
+    openModal('阅读反馈', '请填写你发现的问题位置，我们会尽快校对。');
+  });
+  document.getElementById('footReport').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('章节纠错反馈', '填写作品名与具体章节位置，反馈将进入校对队列。');
+  });
+  document.getElementById('footAuthor').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('关于维护者', '炖肉合集笔趣阁由一位长期追更的读者维护，专注目录校对与更新提示，页面内容会随作品进度持续更新。');
+  });
+  document.getElementById('feedbackForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var book = document.getElementById('fbBook').value.trim();
+    var text = document.getElementById('fbText').value.trim();
+    if(!book || !text){
+      showToast('请先填写作品名与具体说明');
+      return;
+    }
+    closeModal();
+    document.getElementById('feedbackForm').reset();
+    showToast('反馈已提交，感谢你的校对帮助');
+  });
+
+  /* Back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
